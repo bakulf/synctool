@@ -1,0 +1,7 @@
+{
+  "uid": "123456",
+  "api_endpoint": "https://sync-1-us-west1-g.sync.services.mozilla.com/1.5/123456",
+  "hashalg": "sha256",
+  "id": "eyJ...Hawk-id...",
+  "key": "...Hawk-secret-key..."
+}

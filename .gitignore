@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Credentials (tokenserver Hawk keys) — never commit
+creds.json
+*.creds.json
+!creds.example.json
+
+# macOS
+.DS_Store
